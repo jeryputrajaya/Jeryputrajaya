@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Jery Putra Jaya 👋
 
-<!--
-**jeryputrajaya/Jeryputrajaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Informatics Engineering student at the University of Bengkulu, Indonesia.
+Web3 builder exploring blockchain and cybersecurity, with a growing
+focus on smart contract security.
 
-Here are some ideas to get you started:
+> Never Give Up 🚀
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently
+- Learning Solidity and smart contract security
+- Practicing cybersecurity through CTF and digital forensics
+- Building on-chain projects and exploring multiple chains
+
+## 🛠️ Tech Stack
+Solidity · Python · JavaScript · TypeScript · Java · HTML · CSS
+
+## ⭐ Featured Projects
+- [PEPETON Art by Jeeyy](https://github.com/jeryputrajaya/PEPETON-Art-by-jeeyy) — NFT project on the TON Network
+- [NFT Metadata Checker](https://github.com/jeryputrajaya/Nft-metadata-checker) — Tool for checking NFT metadata
+- [CTF Digital Forensics Guide](https://github.com/jeryputrajaya/Panduan-investigasi-CTF-Digital-Forensics) — Cybersecurity learning notes
+- [Bencoleen Guppy](https://github.com/jeryputrajaya/bencoleen-guppy) — Guppy shop and breeding management app
+
+## 📫 Connect With Me
+- LinkedIn: Jery Putra Jaya
+- Instagram: @jeeyy__25
+- TikTok: @jeeyy_25
+- YouTube: @jeeyy_25
