@@ -18,7 +18,7 @@ Solidity · Python · JavaScript · TypeScript · Java · HTML · CSS
 - [NFT ERC721 Contract](https://github.com/jeryputrajaya/nft-erc721-contract) — ERC721 NFT collection contract I have used since 2022
 - [Solidity Project Registry](https://github.com/jeryputrajaya/solidity-project-registry) — On-chain portfolio registry with owner-only access control
 - [PEPETON Art by Jeeyy](https://github.com/jeryputrajaya/PEPETON-Art-by-jeeyy) — NFT project on the TON Network
-- [NFT Metadata Checker](https://github.com/jeryputrajaya/Nft-metadata-checker) — Tool for checking NFT metadata
+- 🔍 [NFT Metadata Checker](https://github.com/jeryputrajaya/Nft-metadata-checker) — Universal NFT link resolver across 18 marketplaces ([live demo](https://jeryputrajaya.github.io/Nft-metadata-checker/))
 - [CTF Digital Forensics Guide](https://github.com/jeryputrajaya/Panduan-investigasi-CTF-Digital-Forensics) — Cybersecurity learning notes
 - [Bencoleen Guppy](https://github.com/jeryputrajaya/bencoleen-guppy) — Guppy shop and breeding management app
 
