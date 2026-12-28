@@ -15,6 +15,8 @@ focus on smart contract security.
 Solidity · Python · JavaScript · TypeScript · Java · HTML · CSS
 
 ## ⭐ Featured Projects
+- [NFT ERC721 Contract](https://github.com/jeryputrajaya/nft-erc721-contract) — ERC721 NFT collection contract I have used since 2022
+- [Solidity Project Registry](https://github.com/jeryputrajaya/solidity-project-registry) — On-chain portfolio registry with owner-only access control
 - [PEPETON Art by Jeeyy](https://github.com/jeryputrajaya/PEPETON-Art-by-jeeyy) — NFT project on the TON Network
 - [NFT Metadata Checker](https://github.com/jeryputrajaya/Nft-metadata-checker) — Tool for checking NFT metadata
 - [CTF Digital Forensics Guide](https://github.com/jeryputrajaya/Panduan-investigasi-CTF-Digital-Forensics) — Cybersecurity learning notes
